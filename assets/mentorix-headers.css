@@ -86,7 +86,7 @@
     width: clamp(4rem, 5vw, 6.5rem);
     height: clamp(4rem, 5vw, 6.5rem);
     transform: translateY(-50%);
-    background: url("/assets/logo-education.png") center / contain no-repeat;
+    background: url("/assets/mentorix-logo-principal.png") center / contain no-repeat;
   }
 
   .navbar_menu::before {
@@ -223,5 +223,45 @@ html[data-wf-item-slug] #header .elements_item_hero_article .benefits_item-text 
   .navbar_component .navbar_menu[data-nav-menu-open] .navbar_link:hover,
   .navbar_component .navbar_menu[data-nav-menu-open] .navbar_link:focus-visible {
     color: #fff;
+  }
+}
+.mentorix-access-choices {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  max-width: 48rem;
+  margin: 2rem auto;
+}
+
+.mentorix-access-card {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  border: 2px solid #fff;
+  border-radius: 1rem;
+  background: #fff;
+  color: #172b62;
+  text-align: center;
+  text-decoration: none;
+}
+
+.mentorix-access-card img {
+  width: 5rem;
+  height: 5rem;
+  object-fit: contain;
+}
+
+.mentorix-access-card:disabled {
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+@media (max-width: 600px) {
+  .mentorix-access-choices {
+    flex-direction: column;
+    padding: 0 1rem;
   }
 }
